@@ -1,0 +1,7 @@
+numpy
+scipy
+torch
+onnxruntime
+sentencepiece
+pyctcdecode
+huggingface_hub
